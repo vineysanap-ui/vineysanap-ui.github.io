@@ -16,11 +16,15 @@
     body { color: #f5f4f2; font-family: "DM Sans", Arial, sans-serif; font-weight: 300; }
     .page { min-height: 100svh; background: #050505; }
     .hero {
-      min-height: 81svh;
-      height: 1070px;
-      max-height: 84svh;
-      position: relative;
-      padding: 30px 5.2vw 0;
+      .hero {
+    min-height: 100svh;
+    height: auto;
+    max-height: none;
+    position: relative;
+    padding: 30px 5.2vw 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
       overflow: hidden;
       background: linear-gradient(180deg, #050505 0%, #050505 69%, #111 100%);
     }
