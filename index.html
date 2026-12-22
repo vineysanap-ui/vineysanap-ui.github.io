@@ -100,8 +100,11 @@
       .footer-name { font-size: 22px; margin-bottom: 19px; }
     }
     @media (min-width: 701px) and (max-height: 900px) {
-      .hero { height: 82vh; min-height: 680px; }
-      .hero-content { top: 57%; }
+      /* Keep the full hero content, including COMING SOON, inside the section. */
+      .hero { height: 850px; min-height: 850px; max-height: none; }
+      .hero-content { top: 48%; }
+      .tagline { margin-top: 28px; }
+      .coming-soon { margin-top: 42px; }
     }
   </style>
 </head>
