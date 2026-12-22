@@ -1,179 +1,122 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>THE CMO HOUSE - Born to Build Brands That Lead.</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
-
-<style>
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
-html {
-    scroll-behavior: smooth;
-    scroll-snap-type: y mandatory;
-}
-
-body {
-    background: #000;
-    color: #fff;
-    font-family: 'DM Sans', sans-serif;
-}
-
-.page {
-    width: 100%;
-    min-height: 100vh;
-    min-height: 100svh;
-    background: #000;
-    padding: 35px 8%;
-    scroll-snap-align: start;
-    display: flex;
-    flex-direction: column;
-}
-
-/* PAGE 1 */
-
-.hero {
-    justify-content: flex-start;
-}
-
-.brand {
-    font-size: 23px;
-    font-weight: 500;
-    letter-spacing: 5px;
-}
-
-.hero-content {
-    margin-top: 17vh;
-}
-
-h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(42px, 7vw, 76px);
-    line-height: 1.05;
-    font-weight: 800;
-    max-width: 850px;
-    letter-spacing: -2px;
-}
-
-.tagline {
-    margin-top: 22px;
-    font-size: 20px;
-    font-weight: 400;
-}
-
-.coming-soon {
-    display: inline-block;
-    margin-top: 32px;
-    padding: 15px 35px;
-    border: 1px solid #fff;
-    color: #fff;
-    font-size: 13px;
-    letter-spacing: 3px;
-    font-weight: 600;
-    text-decoration: none;
-}
-
-/* PAGE 2 */
-
-.contact-page {
-    justify-content: flex-start;
-    padding-top: 55px;
-}
-.contact-content h2 {
-    font-size: 23px;
-    font-weight: 500;
-    letter-spacing: 3px;
-    margin-bottom: 30px;
-}
-
-.contact-details {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    font-size: 16px;
-    font-weight: 300;
-    line-height: 1.7;
-}
-
-.contact-details a {
-    color: #fff;
-    text-decoration: none;
-}
-
-.address {
-    max-width: 350px;
-}
-
-@media (max-width: 600px) {
-
-    .page {
-        padding: 28px 7%;
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050505" />
+  <title>THE CMO HOUSE — Born to Build Brands That Lead.</title>
+  <meta name="description" content="THE CMO HOUSE — Your Marketing Co-Founder." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; background: #050505; }
+    body { color: #f5f4f2; font-family: "DM Sans", Arial, sans-serif; font-weight: 300; }
+    .page { min-height: 100svh; background: #050505; }
+    .hero {
+      min-height: 81svh;
+      height: 1070px;
+      max-height: 84svh;
+      position: relative;
+      padding: 30px 5.2vw 0;
+      overflow: hidden;
+      background: linear-gradient(180deg, #050505 0%, #050505 69%, #111 100%);
     }
-
     .brand {
-        font-size: 18px;
-        letter-spacing: 4px;
+      margin: 0;
+      font-size: 24px;
+      line-height: 1.2;
+      letter-spacing: .19em;
+      font-weight: 400;
+      white-space: nowrap;
     }
-
     .hero-content {
-        margin-top: 19vh;
+      position: absolute;
+      left: 5.2vw;
+      right: 5.2vw;
+      top: 58.2%;
+      transform: translateY(-2%);
     }
-
     h1 {
-        font-size: 43px;
-        letter-spacing: -1.5px;
+      margin: 0;
+      max-width: 1000px;
+      color: #f7f6f4;
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(48px, 6.3vw, 76px);
+      line-height: 1.04;
+      letter-spacing: -.025em;
+      font-weight: 800;
     }
-
     .tagline {
-        font-size: 17px;
+      margin: 34px 0 0;
+      color: #a5a5a5;
+      font-size: clamp(18px, 2.1vw, 25px);
+      line-height: 1.4;
+      letter-spacing: .005em;
     }
-
-    .contact-page {
-        padding-top: 45px;
+    .coming-soon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 67px;
+      min-width: 242px;
+      height: 60px;
+      padding: 0 30px;
+      border: 1px solid #4a4a4a;
+      color: #f3f3f3;
+      background: transparent;
+      font: 400 17px/1 "DM Sans", Arial, sans-serif;
+      letter-spacing: .22em;
+      text-decoration: none;
     }
-}
-</style>
+    footer {
+      min-height: 275px;
+      border-top: 1px solid #242424;
+      padding: 34px 5.2vw 38px;
+      background: linear-gradient(180deg, #111 0%, #151515 100%);
+      color: #777;
+      font-size: 19px;
+      line-height: 1.55;
+    }
+    .footer-name { margin: 0 0 19px; color: #888; font-size: 22px; }
+    footer p { margin: 0 0 10px; }
+    footer a { color: inherit; text-decoration: none; }
+    @media (max-width: 700px) {
+      .hero {
+        height: 1070px;
+        max-height: none;
+        min-height: 0;
+        padding: 30px 5.2vw 0;
+        background: linear-gradient(180deg, #050505 0%, #050505 68%, #111 100%);
+      }
+      .brand { font-size: 24px; letter-spacing: .19em; }
+      .hero-content { top: 58.2%; left: 5.2vw; right: 5.2vw; transform: none; }
+      h1 { font-size: clamp(42px, 9.2vw, 64px); line-height: 1.04; letter-spacing: -.025em; }
+      .tagline { margin-top: 33px; font-size: 22px; }
+      .coming-soon { margin-top: 67px; min-width: 242px; height: 60px; font-size: 17px; }
+      footer { min-height: 275px; padding: 32px 5.2vw 38px; font-size: 19px; }
+      .footer-name { font-size: 22px; margin-bottom: 19px; }
+    }
+    @media (min-width: 701px) and (max-height: 900px) {
+      .hero { height: 82vh; min-height: 680px; }
+      .hero-content { top: 57%; }
+    }
+  </style>
 </head>
-
 <body>
-
-<!-- FIRST PAGE -->
-
-<section class="page hero">
-
-    <div class="brand">THE CMO HOUSE</div>
-
-    <div class="hero-content">
-
-        <h1>
-            Born to Build Brands<br>
-            That Lead.
-        </h1>
-
-        <p class="tagline">
-            Your Marketing Co-Founder
-        </p>
-
-        <a href="#contact" class="coming-soon">
-            COMING SOON
-        </a>
-
-    </div>
-
-</section>
-
-<!-- SECOND PAGE -->
-
-<p class="footer-name">THE CMO HOUSE</p>
+  <main class="page">
+    <section class="hero" aria-label="The CMO House introduction">
+      <p class="brand">THE CMO HOUSE</p>
+      <div class="hero-content">
+        <h1>Born to Build Brands<br>That Lead.</h1>
+        <p class="tagline">Your Marketing Co-Founder</p>
+        <span class="coming-soon">COMING SOON</span>
+      </div>
+    </section>
+    <footer>
+      <p class="footer-name">THE CMO HOUSE</p>
       <p><a href="mailto:viney@thecmohouse.com">viney@thecmohouse.com</a></p>
       <p><a href="tel:+918238580001">+91 8238580001</a></p>
       <p style="margin-top:18px">B2-205, KrishnaShanti Residency,<br>Bavdhan, Pune 411021</p>
